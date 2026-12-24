@@ -1,5 +1,5 @@
 /* Newest version when online, saved copy when offline. */
-const CACHE = 'hotel-v1', CORE = ['./', 'index.html', 'manifest.webmanifest'];
+const CACHE = 'hotel-v2', CORE = ['./', 'index.html', 'manifest.webmanifest'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(async c => {
   await Promise.all(CORE.map(u => c.add(u).catch(() => { })));
 })); });
